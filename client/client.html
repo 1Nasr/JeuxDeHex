@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="client.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <title>Jeu de Hex</title>
+</head>
+<body>
+    <h1>Hub</h1>
+    <p id="messageServeur"></p>
+
+    <div class="divListJoueur" style="display: none;">
+        <h3>Listes des joueurs :</h3>
+        <ul id="listeJoueur"></ul>
+    </div>
+
+    <div class="divConnection">
+        <input type="text" id="pseudo" placeholder="Votre pseudo">
+        <button onclick="join()">S'inscrire</button>
+    </div>
+
+    <div class="divDeConnection" style="display: none;">
+        <button onclick="leave()">Quitter</button>
+    </div>
+
+    <div class="divMessagerie" style="display: none;">
+        <textarea readonly id="messagerie"></textarea>
+        <input type="text" id="messageJoueur" placeholder="Votre message" required>
+        <button onclick="message()">Envoyer</button>
+    </div>
+
+    <div class="divHex">
+        <svg id="hexagone" height="400" width="600"></svg>
+    </div>
+
+    <div class="divNavigation" style="display: none;">
+        <button onclick="reculer()">Précédent</button>
+        <button onclick="avancer()">Suivant</button>
+    </div>
+    <br>
+
+    <button onclick="document.body.classList.toggle('dark-mode')">Dark Mode</button>
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>

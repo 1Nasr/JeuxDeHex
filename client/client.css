@@ -1,0 +1,21 @@
+
+#messageServeur {
+    color:red;
+}
+
+.hexagone {
+    transition: fill .2s ease;
+}
+
+.hexagone {
+    fill:white;
+}
+
+.hexagone:hover {
+    fill:black;
+}
+
+.dark-mode {
+    background-color: #2e2e2e; 
+    color: #d3d3d3;
+}
